@@ -1,0 +1,15 @@
+html, body {
+    height: 100%; /* Faz a página ocupar toda a tela */
+    margin: 0;
+}
+
+.container-central {
+    text-align: center;
+    padding: 100px;
+}
+
+.container-central {
+     background-image: linear-gradient(#208ee9, #24292c, #bd37e6);
+    margin: 0;
+    height: 100vh;   ;
+}

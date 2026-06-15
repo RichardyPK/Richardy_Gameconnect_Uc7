@@ -1,0 +1,115 @@
+.container-central {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+}
+
+.container-central img {
+   margin-bottom: auto
+   ;
+}
+
+.container-central {
+    background-image: linear-gradient(#208ee9, #bd37e6);
+    margin: 0;
+    height: 100vh;
+}
+
+.canto-inferior-esquerdo {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+
+    width: 850px;
+    height: 500px;
+
+    border-radius: 8px;    /* Borda arredondada */
+    box-shadow: 0 4px 6px rgba(255, 255, 255, 0.918); /* Sombra opcional */
+    background-color: #010203; /* Cor de fundo */
+    color: white;          /* Cor do texto */
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    padding: 20px;
+    
+}
+
+ .canto-inferior-direito {
+    position: fixed;       /* Mantém a div fixa na tela */
+    bottom: 20px;          /* Distância do fundo da tela */
+    right: 20px;          /* Distância da borda direita */
+
+      display: flex;            /* Ativa Flexbox */
+  justify-content: center;  /* Centraliza horizontalmente */
+  align-items: center;      /* Centraliza verticalmente */
+  text-align: center;       /* Para várias linhas ficarem centralizadas */
+
+    width: 250px;        /* Largura da div */
+    height: 50px;       /* Altura da div */
+
+    background-color: #0c0f11; /* Cor de fundo */
+    color: rgb(255, 255, 255);          /* Cor do texto */
+    padding: 15px;         /* Espaçamento interno */
+    border-radius: 8px;    /* Borda arredondada */
+    box-shadow: 0 4px 6px rgba(255, 255, 255, 0.767); /* Sombra opcional */
+ }
+
+ .canto-inferior-direito-lado {
+    position: fixed;       /* Mantém a div fixa na tela */
+    bottom: 20px;          /* Distância do fundo da tela */
+    right: 350px;          /* Distância da borda direita */
+
+     display: flex;            /* Ativa Flexbox */
+  justify-content: center;  /* Centraliza horizontalmente */
+  align-items: center;      /* Centraliza verticalmente */
+  text-align: center;       /* Para várias linhas ficarem centralizadas */
+
+    width: 250px;        /* Largura da div */
+    height: 50px;       /* Altura da div */
+
+    background-color: #ACB5AB; /* Cor de fundo */
+    color: rgb(0, 0, 0);          /* Cor do texto */
+    padding: 15px;         /* Espaçamento interno */
+    border-radius: 8px;    /* Borda arredondada */
+    box-shadow: 0 4px 6px rgba(255, 255, 255, 0.767); /* Sombra opcional */
+ }
+
+ .card {
+    width: 320px;
+    height: 140px;
+
+    background: white;
+    border-radius: 10px;
+
+    padding: 10px;
+}
+
+.card h2 {
+    margin-bottom: 20px;
+}
+
+.perfil {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.perfil img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.perfil h3 {
+    margin: 0;
+    color: #666;
+}
+
+.perfil p {
+    margin: 5px 0 0;
+    color: #999;
+}

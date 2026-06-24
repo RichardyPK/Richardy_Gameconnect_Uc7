@@ -8,8 +8,17 @@ html, body {
     padding: 100px;
 }
 
-.container-central {
-     background-image: linear-gradient(#208ee9, #24292c, #bd37e6);
+.container-central {    
+background-image: linear-gradient(#005f96, #4a0e68f1);
     margin: 0;
-    height: 100vh;   ;
+    height: 90vh;   
+}
+
+.imagem {
+        transition: 0.3s;
+}
+
+/* só quando passa o mouse na imagem */
+.imagem:hover {
+transform: scale(1.03);
 }

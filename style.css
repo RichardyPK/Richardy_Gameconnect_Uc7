@@ -1,23 +1,43 @@
-.container-central {
+/* Reset */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Fundo */
+
+body{
+    height: 100vh;
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(#005f96, #4a0e68f1);
+
+    overflow: hidden;
+}
+
+
+/* Logo */
+
+.container-central{
     display: flex;
     justify-content: center;
-    align-items: center;
-    height: 100vh;
-    
+
+    margin-top: 10px;
 }
 
-.container-central img {
-   margin-bottom: auto
-   ;
+.container-central img{
+    width: 370px;
+    border-radius: 8px;
 }
 
-.container-central {
-    background-image: linear-gradient(#208ee9, #bd37e6);
-    margin: 0;
-    height: 100vh;
-}
 
-.canto-inferior-esquerdo {
+/* Painel preto */
+
+.painel-jogadores{
+
     position: fixed;
     bottom: 20px;
     left: 20px;
@@ -25,91 +45,124 @@
     width: 850px;
     height: 500px;
 
-    border-radius: 8px;    /* Borda arredondada */
-    box-shadow: 0 4px 6px rgba(255, 255, 255, 0.918); /* Sombra opcional */
-    background-color: #010203; /* Cor de fundo */
-    color: white;          /* Cor do texto */
+    background: black;
+
+    border-radius: 10px;
+
+    padding: 20px;
 
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
 
-    padding: 20px;
-    
+    box-shadow: 0 0 10px white;
 }
 
- .canto-inferior-direito {
-    position: fixed;       /* Mantém a div fixa na tela */
-    bottom: 20px;          /* Distância do fundo da tela */
-    right: 20px;          /* Distância da borda direita */
 
-      display: flex;            /* Ativa Flexbox */
-  justify-content: center;  /* Centraliza horizontalmente */
-  align-items: center;      /* Centraliza verticalmente */
-  text-align: center;       /* Para várias linhas ficarem centralizadas */
+/* Cards */
 
-    width: 250px;        /* Largura da div */
-    height: 50px;       /* Altura da div */
+.card{
 
-    background-color: #0c0f11; /* Cor de fundo */
-    color: rgb(255, 255, 255);          /* Cor do texto */
-    padding: 15px;         /* Espaçamento interno */
-    border-radius: 8px;    /* Borda arredondada */
-    box-shadow: 0 4px 6px rgba(255, 255, 255, 0.767); /* Sombra opcional */
- }
+    width: 380px;
+    height: 180px;
 
- .canto-inferior-direito-lado {
-    position: fixed;       /* Mantém a div fixa na tela */
-    bottom: 20px;          /* Distância do fundo da tela */
-    right: 350px;          /* Distância da borda direita */
+    background: rgb(240,240,240);
 
-     display: flex;            /* Ativa Flexbox */
-  justify-content: center;  /* Centraliza horizontalmente */
-  align-items: center;      /* Centraliza verticalmente */
-  text-align: center;       /* Para várias linhas ficarem centralizadas */
-
-    width: 250px;        /* Largura da div */
-    height: 50px;       /* Altura da div */
-
-    background-color: #ACB5AB; /* Cor de fundo */
-    color: rgb(0, 0, 0);          /* Cor do texto */
-    padding: 15px;         /* Espaçamento interno */
-    border-radius: 8px;    /* Borda arredondada */
-    box-shadow: 0 4px 6px rgba(255, 255, 255, 0.767); /* Sombra opcional */
- }
-
- .card {
-    width: 320px;
-    height: 140px;
-
-    background: white;
     border-radius: 10px;
 
-    padding: 10px;
-}
+    padding: 20px;
 
-.card h2 {
-    margin-bottom: 20px;
-}
-
-.perfil {
     display: flex;
     align-items: center;
-    gap: 15px;
+
+    transition: 0.3s;
 }
 
-.perfil img {
-    width: 50px;
-    height: 50px;
+.card:hover{
+    transform: scale(1.03);
+}
+
+
+/* Perfil */
+
+.perfil{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.perfil img{
+    width: 60px;
+    height: 60px;
     border-radius: 50%;
 }
 
-.perfil h3 {
-    margin: 0;
-    color: #666;
+.perfil h3{
+    font-size: 24px;
+    color: #444;
 }
 
-.perfil p {
-    margin: 5px 0 0;
-    color: #999;
+.perfil p{
+    color: gray;
+    margin-top: 5px;
+}
+
+
+/* Área dos botões */
+
+.botoes{
+
+    position: fixed;
+
+    right: 20px;
+    bottom: 20px;
+
+    display: flex;
+    gap: 20px;
+}
+
+
+/* Botões */
+
+button{
+
+    width: 250px;
+    height: 70px;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+/* Login */
+
+.login{
+    background: #a3eed1;
+    color: black;
+
+    box-shadow: 0 0 8px white;
+}
+
+
+/* Register */
+
+.register{
+    background: #0a0d10;
+    color: white;
+
+    box-shadow: 0 0 8px white;
+}
+
+
+/* Hover */
+
+button:hover{
+    transform: scale(1.05);
 }

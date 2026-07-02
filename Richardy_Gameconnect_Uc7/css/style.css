@@ -1,0 +1,168 @@
+/* Reset */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Fundo */
+
+body{
+    height: 100vh;
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(#005f96, #4a0e68f1);
+
+    overflow: hidden;
+}
+
+
+/* Logo */
+
+.container-central{
+    display: flex;
+    justify-content: center;
+
+    margin-top: 10px;
+}
+
+.container-central img{
+    width: 370px;
+    border-radius: 8px;
+}
+
+
+/* Painel preto */
+
+.painel-jogadores{
+
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+
+    width: 850px;
+    height: 500px;
+
+    background: black;
+
+    border-radius: 10px;
+
+    padding: 20px;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    box-shadow: 0 0 10px white;
+}
+
+
+/* Cards */
+
+.card{
+
+    width: 380px;
+    height: 180px;
+
+    background: rgb(240,240,240);
+
+    border-radius: 10px;
+
+    padding: 20px;
+
+    display: flex;
+    align-items: center;
+
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: scale(1.03);
+}
+
+
+/* Perfil */
+
+.perfil{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.perfil img{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.perfil h3{
+    font-size: 24px;
+    color: #444;
+}
+
+.perfil p{
+    color: gray;
+    margin-top: 5px;
+}
+
+
+/* Área dos botões */
+
+.botoes{
+
+    position: fixed;
+
+    right: 20px;
+    bottom: 20px;
+
+    display: flex;
+    gap: 20px;
+}
+
+
+/* Botões */
+
+button{
+
+    width: 250px;
+    height: 70px;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+/* Login */
+
+.login{
+    background: #a3eed1;
+    color: black;
+
+    box-shadow: 0 0 8px white;
+}
+
+
+/* Register */
+
+.register{
+    background: #0a0d10;
+    color: white;
+
+    box-shadow: 0 0 8px white;
+}
+
+
+/* Hover */
+
+button:hover{
+    transform: scale(1.05);
+}

@@ -1,0 +1,148 @@
+/* Reset */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Fundo */
+
+/* Reset */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Fundo */
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(#005f96, #4a0e68f1);
+}
+
+
+/* Painel preto */
+
+.container{
+    width: 90%;
+    height: 80%;
+
+    background: black;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Caixa login */
+
+.login-box{
+    width: 450px;
+}
+
+
+/* Título */
+
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+
+    color: #8c52ff;
+}
+
+
+/* Form */
+
+form{
+    background: white;
+    padding: 25px;
+
+    border-radius: 10px;
+}
+
+
+/* Labels */
+
+label{
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+
+/* Inputs */
+
+input[type="email"],
+input[type="password"]{
+    width: 100%;
+    padding: 10px;
+
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+
+/* Área lembrar + esqueci senha */
+
+.opcoes{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.opcoes a{
+    text-decoration: none;
+    color: #6a4cff;
+}
+
+
+/* Botão */
+
+button{
+    margin-top: 20px;
+
+    width: 100%;
+    padding: 12px;
+
+    border: none;
+    border-radius: 5px;
+
+    background: #222;
+    color: white;
+
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover{
+    background: #444;
+}
+
+
+/* Link cadastro */
+
+.cadastro-link{
+    text-align: center;
+    margin-top: 15px;
+}
+
+.cadastro-link a{
+    color: #6a4cff;
+    text-decoration: none;
+}
